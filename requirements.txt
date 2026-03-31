@@ -1,0 +1,7 @@
+streamlit
+requests
+python-dotenv
+chromadb
+langchain-text-splitters
+pypdf
+numpy
